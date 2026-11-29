@@ -37,6 +37,7 @@ This is a client side single-page angular frontend created to hold many differen
 
 - Framework: `Angular 22`
 - Language: `TypeScript 6`
+- UI: `Angular Material 22`
 - Testing: `Vitest 5`
 - Runtime: `Node 26`
 - Deployment: `GitHub Pages`
